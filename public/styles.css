@@ -138,6 +138,10 @@
     letter-spacing: -0.035em;
     color: var(--text);
   }
+
+  .hero-content h2 {
+    color: var(--accent);
+  }
     .hero-content .subname { 
         color: var(--accent);
   }
