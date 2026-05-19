@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Developer Portfolio</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ══════════════ NAV ══════════════ -->
+<nav>
+  <a href="#hero" class="nav-logo">Trimax.io</a>
+  <ul class="nav-links">
+    <li><a href="#about-section">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Software Engineer · Port Harcourt, NG</div>
+    <h1 class="hero-name">TRIMAX</h1>
+    <h2 class="subname">Chukwu Onyedikachi Emmanuel.</h2>
+    <p class="hero-role">Full-Stack · Mobile (iOS & Android) · Backend Systems</p>
+    <p class="hero-desc">
+      I design and build end-to-end digital products — from pixel-perfect mobile apps
+      on iOS &amp; Android, to resilient backend systems and fast, modern web interfaces.
+      Obsessed with clean architecture, performance, and developer experience.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+    <div class="status-dot">
+      <span class="dot"></span>
+      Available for new projects &amp; roles
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════ ABOUT ══════════════ -->
+<section id="about-section">
+  <div id="about" class="reveal">
+    <div class="about-left">
+      <div class="section-label">About</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-stat-grid">
+        <div class="about-stat">
+          <div class="about-stat-num">5+</div>
+          <div class="about-stat-label">Years Experience</div>
+        </div>
+        <div class="about-stat">
+          <div class="about-stat-num">20+</div>
+          <div class="about-stat-label">Projects Shipped</div>
+        </div>
+        <div class="about-stat">
+          <div class="about-stat-num">3</div>
+          <div class="about-stat-label">Platforms Mastered</div>
+        </div>
+        <div class="about-stat">
+          <div class="about-stat-num">∞</div>
+          <div class="about-stat-label">Lines of Code</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-right">
+      <p>
+        I'm a software engineer with deep roots in full-stack web development,
+        native mobile (iOS &amp; Android), and backend systems engineering.
+        I care deeply about building things that are fast, maintainable, and enjoyable to use.
+      </p>
+      <p>
+        Whether it's architecting a distributed API gateway, shipping a SwiftUI app to the App Store,
+        or building a Next.js SaaS product from scratch — I bring the same level of rigour and craft to every layer of the stack.
+      </p>
+      <p>
+        Based in Port Harcourt, Nigeria. Open to remote opportunities worldwide.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════ SKILLS ══════════════ -->
+<section id="skills">
+  <div class="reveal">
+    <div class="section-label">Expertise</div>
+    <h2 class="section-title">Tech Stack</h2>
+  </div>
+  <div class="skills-grid reveal">
+    <div class="skill-group">
+      <div class="skill-group-title">Frontend / Web</div>
+      <div class="skill-tags">
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">Next.js</span>
+        <span class="skill-tag">TypeScript</span>
+        <span class="skill-tag">Tailwind CSS</span>
+        <span class="skill-tag">HTML/CSS</span>
+      </div>
+    </div>
+    <!-- <div class="skill-group">
+      <div class="skill-group-title">iOS Development</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Swift</span>
+        <span class="skill-tag">SwiftUI</span>
+        <span class="skill-tag">UIKit</span>
+        <span class="skill-tag">Xcode</span>
+        <span class="skill-tag">CoreData</span>
+        <span class="skill-tag">CoreML</span>
+      </div>
+    </div> -->
+    <div class="skill-group">
+      <div class="skill-group-title">Android Development</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Kotlin</span>
+        <span class="skill-tag">Jetpack Compose</span>
+        <span class="skill-tag">Android SDK</span>
+        <span class="skill-tag">Room</span>
+        <span class="skill-tag">Retrofit</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Cross-Platform Mobile</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Flutter</span>
+        <span class="skill-tag">Dart</span>
+        <span class="skill-tag">React Native</span>
+        <span class="skill-tag">Expo</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Backend / Systems</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Rust</span>
+        <span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">GraphQL</span>
+        <span class="skill-tag">gRPC</span>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-title">Infra & Data</div>
+      <div class="skill-tags">
+        <span class="skill-tag">PostgreSQL</span>
+        <span class="skill-tag">Redis</span>
+        <span class="skill-tag">MongoDB</span>
+        <span class="skill-tag">Docker</span>
+        <span class="skill-tag">AWS</span>
+        <span class="skill-tag">GCP</span>
+        <span class="skill-tag">Kafka</span>
+        <span class="skill-tag">CI/CD</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════ PROJECTS ══════════════ -->
+<section id="projects">
+  <div class="reveal">
+    <div class="section-label">Work</div>
+    <h2 class="section-title">Featured Projects</h2>
+  </div>
+  <div class="projects-grid reveal">
+
+    <div class="project-card">
+      <div class="project-type">Mobile · iOS &amp; Android</div>
+      <div class="project-title">FinTrack App</div>
+      <div class="project-desc">A cross-platform personal finance manager with real-time syncing, budget analytics, biometric auth, and bank-grade encryption.</div>
+      <div class="project-links">
+        <a href="#" class="project-link">Live App ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+      <div class="project-stack">
+        <span class="stack-pill">Flutter</span>
+        <span class="stack-pill">Firebase</span>
+        <span class="stack-pill">Dart</span>
+        <span class="stack-pill">Node.js</span>
+        <span class="stack-pill">PostgreSQL</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-type">Full-Stack · Web SaaS</div>
+      <div class="project-title">CollabDesk</div>
+      <div class="project-desc">A real-time project management platform with live presence indicators, Kanban boards, team chat built on WebSockets, and role-based access control.</div>
+      <div class="project-links">
+        <a href="#" class="project-link">Live Demo ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+      <div class="project-stack">
+        <span class="stack-pill">Next.js</span>
+        <span class="stack-pill">TypeScript</span>
+        <span class="stack-pill">Go</span>
+        <span class="stack-pill">PostgreSQL</span>
+        <span class="stack-pill">Redis</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-type">Backend · Systems Engineering</div>
+      <div class="project-title">SwiftGate API</div>
+      <div class="project-desc">A high-throughput API gateway handling 50k+ req/s with rate limiting, JWT auth middleware, distributed tracing, and automatic failover.</div>
+      <div class="project-links">
+        <a href="#" class="project-link">Case Study ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+      <div class="project-stack">
+        <span class="stack-pill">Go</span>
+        <span class="stack-pill">Kafka</span>
+        <span class="stack-pill">Docker</span>
+        <span class="stack-pill">AWS ECS</span>
+        <span class="stack-pill">Prometheus</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-type">Mobile · iOS Native</div>
+      <div class="project-title">Pulse Health</div>
+      <div class="project-desc">A native iOS wellness app with HealthKit integration, AI-powered insights via CoreML, and fluid custom SwiftUI animations. 4.9★ on App Store.</div>
+      <div class="project-links">
+        <a href="#" class="project-link">App Store ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+      <div class="project-stack">
+        <span class="stack-pill">Swift</span>
+        <span class="stack-pill">SwiftUI</span>
+        <span class="stack-pill">HealthKit</span>
+        <span class="stack-pill">CoreML</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-type">Full-Stack · SaaS</div>
+      <div class="project-title">InvoiceFlow</div>
+      <div class="project-desc">An automated invoicing and payments SaaS with Stripe integration, smart PDF generation, multi-currency support, and recurring billing.</div>
+      <div class="project-links">
+        <a href="#" class="project-link">Live App ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+      <div class="project-stack">
+        <span class="stack-pill">React</span>
+        <span class="stack-pill">Python</span>
+        <span class="stack-pill">FastAPI</span>
+        <span class="stack-pill">Stripe</span>
+        <span class="stack-pill">Postgres</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-type">Backend · Open Source</div>
+      <div class="project-title">CacheLayer</div>
+      <div class="project-desc">An open-source Node.js caching middleware with Redis, in-memory, and multi-tier strategies. 1k+ GitHub stars, used in production by 50+ teams.</div>
+      <div class="project-links">
+        <a href="#" class="project-link">npm ↗</a>
+        <a href="#" class="project-link">GitHub ↗</a>
+      </div>
+      <div class="project-stack">
+        <span class="stack-pill">TypeScript</span>
+        <span class="stack-pill">Redis</span>
+        <span class="stack-pill">npm</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════ EXPERIENCE ══════════════ -->
+<section id="experience">
+  <div class="reveal">
+    <div class="section-label">Timeline</div>
+    <h2 class="section-title">Experience</h2>
+  </div>
+  <div class="timeline reveal">
+
+    <div class="timeline-item">
+      <div class="timeline-period">2025 — Present</div>
+      <div class="timeline-role">Senior Software Engineer</div>
+      <div class="timeline-company">Your Current Company · Remote</div>
+      <div class="timeline-desc">
+        Leading development of core backend services and microservices migration.
+        Shipped two mobile apps (iOS &amp; Android) from 0 to production. Mentoring
+        a team of 4 junior engineers and driving architecture decisions.
+      </div>
+      <div class="timeline-tags">
+        <span class="timeline-tag">Flutter</span>
+        <span class="timeline-tag">React</span>
+        <span class="timeline-tag">Javascript</span>
+        <span class="timeline-tag">GitHub</span>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-period">2023 — 2025</div>
+      <div class="timeline-role">Full-Stack Developer</div>
+      <div class="timeline-company">Previous Company · Port Harcourt, NG</div>
+      <div class="timeline-desc">
+        Built customer-facing web products and internal tooling serving 30k+ users.
+        Introduced CI/CD pipelines that reduced deployment time by 60%.
+        Led mobile development initiative that grew monthly active users by 3×.
+      </div>
+      <div class="timeline-tags">
+        <span class="timeline-tag">Next.js</span>
+        <span class="timeline-tag">Node.js</span>
+        <span class="timeline-tag">Flutter</span>
+        <span class="timeline-tag">MongoDB</span>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-label">Let's Build</div>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="contact-intro">
+      Open to freelance projects, full-time roles, and interesting collaborations.
+      I typically respond within 24 hours — drop me a line.
+    </p>
+    <div class="contact-box">
+      <a href="mailto:onyedikachichukwu8@gmail.com" class="contact-email">onyedikachichukwu8@gmail.com</a>
+      <a href="mailto:onyedikachichukwu8@gmail.com" class="btn-primary" style="margin: 0 auto 1.5rem; display: inline-block;">Send a Message</a>
+      <div class="contact-links">
+        <a href="https://github.com/Trimaxcoder" class="contact-link" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/yourusername" class="contact-link" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com/yourusername" class="contact-link" target="_blank" rel="noopener">Twitter / X</a>
+        <a href="/resume.pdf" class="contact-link" target="_blank" rel="noopener">Resume ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  &copy; 2026 · Crafted with precision · Port Harcourt, Nigeria
+</footer>
+
+<!-- ══════════════ SCROLL REVEAL JS ══════════════ -->
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Stagger child cards inside grids
+  document.querySelectorAll('.projects-grid .project-card, .skills-grid .skill-group').forEach((el, i) => {
+    el.style.transitionDelay = (i * 0.07) + 's';
+  });
+</script>
+
+</body>
+</html>
